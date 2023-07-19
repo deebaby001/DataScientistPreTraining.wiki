@@ -1,5 +1,6 @@
 
-https://www.bing.com/images/search?view=detailV2&ccid=hbMQykYr&id=033FD5474C65139A27D6D35621CE94BB32E603A1&thid=OIP.hbMQykYrf9n9SnvQF5DZhAHaFt&mediaurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.85b310ca462b7fd9fd4a7bd01790d984%3frik%3doQPmMruUziFW0w%26riu%3dhttp%253a%252f%252fpluspng.com%252fimg-png%252fhump-day-png-hd-happy-hump-day-quote-with-camel-907.png%26ehk%3ddavHkATZrbjxccCo7Z4gGKExiMLfZ05jr6qOIYa39X0%253d%26risl%3d%26pid%3dImgRaw%26r%3d0&exph=700&expw=907&q=hump+day+images&simid=608014571898347248&FORM=IRPRST&ck=8CA0F931FEF0338DD15E748D2C8ECC08&selectedIndex=10
+[Hump Day](https://th.bing.com/th/id/R.85b310ca462b7fd9fd4a7bd01790d984?rik=oQPmMruUziFW0w&riu=http%3a%2f%2fpluspng.com%2fimg-png%2fhump-day-png-hd-happy-hump-day-quote-with-camel-907.png&ehk=davHkATZrbjxccCo7Z4gGKExiMLfZ05jr6qOIYa39X0%3d&risl=&pid=ImgRaw&r=0)
+
 
 
 (Day 3 ? Oh Really? Well... not actually! LOL!)
